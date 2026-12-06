@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentinel · Alyna Takahashi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="case.css">
+</head>
+<body>
+<div class="wrap case">
+
+  <div class="case-top">
+    <a href="../index.html#work">← ALYNA TAKAHASHI</a>
+    <a href="../index.html#work">ALL WORK</a>
+  </div>
+
+  <section class="case-hero">
+    <span class="idx">01 · CLI TOOL</span>
+    <h1>Sentinel</h1>
+    <p class="lede">A terminal research agent that gives a crypto fund a sourced first look at any token in about two minutes.</p>
+    <p class="org">THE SPARTAN GROUP</p>
+  </section>
+
+  <dl class="case-meta">
+    <div><dt>TIMELINE</dt><dd>Summer 2026</dd></div>
+    <div><dt>ROLE</dt><dd>Owner of the research agent (intern)</dd></div>
+    <div><dt>COLLABORATORS</dt><dd>AI Labs and the funds team</dd></div>
+    <div><dt>TOOLS</dt><dd>Python, Claude, DefiLlama, CoinGecko, Dune</dd></div>
+  </dl>
+
+  <div class="case-visual term">
+<pre><span class="p">$</span> <span class="c">sentinel research hype</span>
+<span class="a">? What is your current view on HYPE?  › skip</span>
+<span class="a">? Thesis to test  › long</span>
+<span class="d">  pulling data snapshot…</span>
+<span class="k">  ✓ valuation vs. 6 comparable tokens</span>
+<span class="k">  ✓ bull vs. bear debate</span>
+<span class="k">  ✓ every figure tagged: data · model · inference</span>
+<span class="c">  CALL: LONG   CONVICTION: 4/5   COST: $0.82</span>
+<span class="d">  saved → reports/hype.md  +  hype.pdf</span>  <span class="d">(sample run)</span></pre>
+  </div>
+
+  <!-- THE BRIEF -->
+  <section class="block">
+    <h2>THE BRIEF</h2>
+    <div class="body">
+      <p class="statement">How can a small funds team get a first look at any token in a few minutes?</p>
+      <p>One command and a couple of quick questions turn into a sourced report with comps, a bull vs. bear debate and a conviction score.</p>
+    </div>
+  </section>
+
+  <!-- THE PROBLEM -->
+  <section class="block">
+    <h2>THE PROBLEM</h2>
+    <div class="body">
+      <p class="statement">There are more tokens than the team has analysts.</p>
+      <div class="metrics two">
+        <div class="metric"><div class="n">1,000+</div><div class="l">tokens worth a look</div></div>
+        <div class="metric"><div class="n">~200</div><div class="l">the funds team could realistically cover</div></div>
+      </div>
+      <p>Every first look meant pulling data from four sources, picking comparable tokens, building a valuation and writing a thesis, all by hand.</p>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="block">
+    <h2>INSIGHTS</h2>
+    <div class="body">
+      <div class="insight-list">
+        <div class="insight-card">
+          <span class="num">01</span>
+          <h3>One inaccuracy can turn users away from the tool.</h3>
+          <p>If a fee figure or a comp is off, analysts stop trusting the call that comes after it.</p>
+        </div>
+        <div class="insight-card">
+          <span class="num">02</span>
+          <h3>Most mistakes come from the data or the LLM's reasoning.</h3>
+          <p>Early reports had fees annualized the wrong way and comp sets that didn't fit, and when the model couldn't find a number it sometimes made one up. We fixed this by checking every cited number against the data snapshot and tagging it as DATA, MODEL or INFERENCE.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE OPPORTUNITY -->
+  <section class="opportunity">
+    <span class="lbl">THE OPPORTUNITY</span>
+    <p>What if the team had an extra analyst for the tokens nobody has time to cover?</p>
+  </section>
+
+  <section class="block">
+    <h2>THE ROADMAP</h2>
+    <div class="body">
+      <p>Sentinel was planned in phases. It starts by researching one token at a time, and later phases have it find its own ideas across 500+ tokens, track its calls in a paper portfolio, and eventually trade with human approval.</p>
+      <ol class="phases">
+        <li class="now"><span class="ph">PHASE 1 · NOW</span>Research one token at a time</li>
+        <li><span class="ph">PHASE 2</span>Find its own ideas across 500+ tokens</li>
+        <li><span class="ph">PHASE 3</span>Track its calls in a paper portfolio</li>
+        <li><span class="ph">PHASE 4</span>Trade, with human approval</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="block">
+    <h2>SOLUTION</h2>
+    <div class="body">
+      <p class="statement">Introducing Sentinel.</p>
+      <p>An analyst types one command and a token name, and a few minutes later gets a report that values the token against its peers, argues the bull and bear case, and makes a call.</p>
+    </div>
+  </section>
+
+  <!-- DEEP DIVE 1 -->
+  <section class="block">
+    <h2>DEEP DIVE 01</h2>
+    <div class="body">
+      <p class="statement sm">How do we make the report useful to someone who already has a view?</p>
+      <div class="dir chosen">
+        <span class="tag">CHOSEN DIRECTION</span>
+        <p>Sentinel asks for the analyst's view before it runs, and the report tests that thesis.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEEP DIVE 2 -->
+  <section class="block">
+    <h2>DEEP DIVE 02</h2>
+    <div class="body">
+      <p class="statement sm">How do we make runs fast and cheap enough to use often?</p>
+      <div class="dir">
+        <span class="tag">EXPLORATION 1</span>
+        <p>The first version took about 15 minutes and a few dollars a run.</p>
+      </div>
+      <div class="dir chosen">
+        <span class="tag">CHOSEN DIRECTION</span>
+        <p>I brought it down to about two minutes and under a dollar, and added a spend limit so analysts always know what a run will cost.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEEP DIVE 3 -->
+  <section class="block">
+    <h2>DEEP DIVE 03</h2>
+    <div class="body">
+      <p class="statement sm">How do we find out when a report is wrong?</p>
+      <div class="dir chosen">
+        <span class="tag">CHOSEN DIRECTION</span>
+        <p>A one-minute scoring step after each report sends the analyst's ratings and notes straight back to us.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUTCOME -->
+  <section class="block">
+    <h2>THE OUTCOME</h2>
+    <div class="body">
+      <p class="statement"><span class="fill">N</span> reports scored by the funds team.</p>
+      <p>Once reports clear the quality bar, the next phase has Sentinel screening tokens and finding ideas on its own.</p>
+    </div>
+  </section>
+
+  <!-- REFLECTION -->
+  <section class="block">
+    <h2>REFLECTION</h2>
+    <div class="body">
+      <p>Building Sentinel showed me that analysts only rely on an AI tool when they can check its work, so most of my time went into data accuracy and making feedback easy to give.</p>
+    </div>
+  </section>
+
+  <div class="case-next">
+    <span class="lbl">NEXT PROJECT</span>
+    <a href="spotify.html">Spotify tool <span class="go">→</span></a>
+  </div>
+
+  <footer class="site-footer"><span>© 2026 Alyna Takahashi</span><a href="../index.html#work">Back to all work</a></footer>
+</div>
+</body>
+</html>

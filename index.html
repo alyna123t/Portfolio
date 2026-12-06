@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alyna Takahashi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <a href="index.html" class="logo">Alyna Takahashi</a>
+    <nav aria-label="Main navigation">
+      <button class="nav-link active" data-section="work">WORK</button>
+      <button class="nav-link" data-section="play">PLAY</button>
+      <button class="nav-link" data-section="about">ABOUT</button>
+    </nav>
+  </header>
+
+  <!-- ================= WORK ================= -->
+  <section id="work" class="section active">
+
+    <div class="intro">
+      <h1>Alyna Takahashi is a student at Barnard College studying Cognitive Science with a specialization in AI.</h1>
+      <p class="intro-sub">Previously, built AI tools at The Spartan Group and OM Venture Capital. Loves to learn how to build new things, play tennis and discover new music.</p>
+    </div>
+
+    <div class="bento">
+
+      <!-- 01 SENTINEL -->
+      <a href="work/sentinel.html" class="tile big w2 h2" data-tags="fintech">
+        <div class="head">
+          <div class="head-top"><span class="idx">01 · CLI TOOL</span><span class="status intern">THE SPARTAN GROUP</span></div>
+          <h2>Sentinel <span class="go">→</span></h2>
+          <p class="desc">A terminal research agent for a crypto fund's investment team. One command gives you a sourced token report with comps, a bull vs. bear debate and a conviction score.</p>
+        </div>
+        <div class="demo term">
+          <div class="term-bar"><i></i><i></i><i></i><span>sentinel — zsh</span></div>
+          <div class="term-body" id="term"></div>
+        </div>
+      </a>
+
+      <!-- 02 SIMMER -->
+      <a href="https://simmer.markets" target="_blank" rel="noopener" class="tile h2" data-tags="fintech">
+        <div class="head">
+          <div class="head-top"><span class="idx">02 · WEB APP</span><span class="status intern">THE SPARTAN GROUP</span></div>
+          <h2>Simmer <span class="go">↗</span></h2>
+          <p class="desc">Prediction markets for the agent economy.</p>
+          <p class="live-line"><span class="status live">LIVE</span></p>
+        </div>
+        <div class="demo">
+          <div class="q">Will an AI agent close a $1M deal autonomously by 2027?</div>
+          <div class="prob"><span id="prob">62</span>%<small>YES</small></div>
+          <div class="delta up" id="delta">▲ 0.0 today</div>
+          <div class="sample">sample market · simulated</div>
+          <svg class="spark" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#1fae5b" stop-opacity=".22"/>
+                <stop offset="1" stop-color="#1fae5b" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path id="area" fill="url(#g)"/>
+            <path id="lineP" fill="none" stroke="#1fae5b" stroke-width="2" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </div>
+      </a>
+
+      <!-- 03 SORCERER -->
+      <a href="https://vcsorcerer.com" target="_blank" rel="noopener" class="tile" data-tags="venture">
+        <div class="head">
+          <div class="head-top"><span class="idx">03 · PLATFORM</span><span class="status live">LIVE</span></div>
+          <h2>Sorcerer <span class="go">↗</span></h2>
+          <p class="desc">Finds and ranks startups for VC deal sourcing.</p>
+        </div>
+        <div class="demo">
+          <div class="funnel" id="funnel">
+            <div class="stage-row"><span class="lbl">SCANNED</span><div class="b" data-w="100">1,204</div></div>
+            <div class="stage-row"><span class="lbl">MATCHED</span><div class="b" data-w="52">86</div></div>
+            <div class="stage-row"><span class="lbl">ENRICHED</span><div class="b" data-w="30">31</div></div>
+            <div class="stage-row"><span class="lbl">SHORTLIST</span><div class="b" data-w="16">9</div></div>
+          </div>
+        </div>
+      </a>
+
+      <!-- 04 SPOTIFY -->
+      <a href="work/spotify.html" class="tile" data-tags="personal">
+        <div class="head">
+          <div class="head-top"><span class="idx">04 · WEB APP</span><span class="status building">BUILDING</span></div>
+          <h2>Spotify tool <span class="go">→</span></h2>
+          <p class="desc">Generates cover art from a playlist's mood.</p>
+        </div>
+        <div class="demo">
+          <div class="np">
+            <div class="cover"></div>
+            <div><div class="track">Late Night Drive</div><div class="artist">24 songs · cover generated</div></div>
+          </div>
+          <div class="eq" id="eq"></div>
+        </div>
+      </a>
+
+      <!-- 05 RESEARCH SYNTHESIZER -->
+      <a href="work/research-synthesizer.html" class="tile w2 h2" data-tags="personal">
+        <div class="head">
+          <div class="head-top"><span class="idx">05 · AGENT</span><span class="status building">BUILDING</span></div>
+          <h2>Research synthesizer <span class="go">→</span></h2>
+          <p class="desc">Turns user interview recordings into themes and an affinity map.</p>
+        </div>
+        <div class="demo board" id="board"></div>
+      </a>
+
+      <!-- 06 MARKET BRIEFING -->
+      <a href="work/market-briefing.html" class="tile h2" data-tags="fintech personal">
+        <div class="head">
+          <div class="head-top"><span class="idx">06 · DIGEST</span><span class="status building">BUILDING</span></div>
+          <h2>Market briefing <span class="go">→</span></h2>
+          <p class="desc">A daily rundown of what moved and why, ready before the open.</p>
+        </div>
+        <div class="demo brief">
+          <div class="brief-date" id="briefDate"></div>
+          <h3>3 things to know before the open</h3>
+          <ol>
+            <li>Rates: futures price in one more cut this year</li>
+            <li>Earnings: chipmakers guide above consensus</li>
+            <li>Crypto: ETF inflows extend a five-day streak</li>
+          </ol>
+        </div>
+      </a>
+
+      <!-- 07 EMAIL -->
+      <a href="work/email-automation.html" class="tile" data-tags="venture">
+        <div class="head">
+          <div class="head-top"><span class="idx">07 · AUTOMATION</span></div>
+          <h2>Email automation <span class="go">→</span></h2>
+          <p class="desc">Drafts personalized founder outreach in each sender's voice, straight into Gmail.</p>
+          <p class="org">OM VENTURE CAPITAL</p>
+        </div>
+        <div class="demo">
+          <div class="inbox"><span id="inbox">40</span></div>
+          <div class="inbox-sub">drafts a day, up from 40 by hand</div>
+        </div>
+      </a>
+
+      <!-- 08 PODCAST TRANSCRIBER -->
+      <a href="work/podcast-transcriber.html" class="tile" data-tags="venture">
+        <div class="head">
+          <div class="head-top"><span class="idx">08 · AUTOMATION</span></div>
+          <h2>Podcast transcriber <span class="go">→</span></h2>
+          <p class="desc">Turns episodes into searchable transcripts.</p>
+          <p class="org">OM VENTURE CAPITAL</p>
+        </div>
+        <div class="demo pod">
+          <div class="wave" id="wave"></div>
+          <div class="pod-lines" id="podLines"></div>
+        </div>
+      </a>
+
+      <!-- 09 MARKETING AGENT -->
+      <a href="work/marketing-agent.html" class="tile w2" data-tags="fintech">
+        <div class="head">
+          <div class="head-top"><span class="idx">09 · AGENT</span><span class="status intern">THE SPARTAN GROUP</span></div>
+          <h2>Marketing agent <span class="go">→</span></h2>
+          <p class="desc">Turns Simmer's weekly ships and tweets into ready-to-post community updates, one skill per format.</p>
+        </div>
+        <div class="demo mkt">
+          <div class="mkt-list" id="mktList"></div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ================= PLAY ================= -->
+  <section id="play" class="section">
+    <div class="intro">
+      <h1>Play. <span>Film photography, music and other things I make for fun.</span></h1>
+    </div>
+    <div class="play-list">
+      <div class="play-group">
+        <div class="group-head"><span>FILM PHOTOGRAPHY</span><span>06</span></div>
+        <ul>
+          <li><button class="play-row" data-src="images/film/film-01.jpg" data-alt="Friends talking on a rooftop terrace above the sea"><span class="n">01</span><span class="t">Rooftop above the sea</span><span class="k">FILM</span></button></li>
+          <li><button class="play-row" data-src="images/film/film-02.jpg" data-alt="A hand with a red beaded bracelet reaching into a blue sky"><span class="n">02</span><span class="t">Red bracelet</span><span class="k">FILM</span></button></li>
+          <li><button class="play-row" data-src="images/film/film-03.jpg" data-alt="Someone floating on their back in clear shallow water"><span class="n">03</span><span class="t">Floating</span><span class="k">FILM</span></button></li>
+          <li><button class="play-row" data-src="images/film/film-04.jpg" data-alt="Two friends lying on the grass in the sun"><span class="n">04</span><span class="t">Afternoon on the grass</span><span class="k">FILM</span></button></li>
+          <li><button class="play-row" data-src="images/film/film-05.jpg" data-alt="Looking down on a tiled roof, trees and a curving street"><span class="n">05</span><span class="t">From above</span><span class="k">FILM</span></button></li>
+          <li><button class="play-row" data-src="images/film/film-06.jpg" data-alt="Three friends on a beach watching the sun set behind two islands"><span class="n">06</span><span class="t">Sunset, two islands</span><span class="k">FILM</span></button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="hover-preview" id="hoverPreview" aria-hidden="true"><img alt=""></div>
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lb-close" aria-label="Close">×</button>
+      <button class="lb-nav prev" aria-label="Previous">←</button>
+      <img alt="">
+      <button class="lb-nav next" aria-label="Next">→</button>
+      <span class="lb-count"></span>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <div class="about">
+      <div class="about-text">
+        <img class="portrait" src="images/portrait.jpg" alt="Portrait of Alyna Takahashi">
+        <p>Alyna Takahashi designs and builds tools that turn messy workflows into simple ones, from research agents at a crypto fund to automations for a venture firm.</p>
+        <p>Currently studying Cognitive Science with a specialization in AI at Barnard College. Previously at The Spartan Group and OM Venture Capital.</p>
+        <p>Outside of work: health and nutrition, interior design, music and film photography.</p>
+      </div>
+      <div class="about-links">
+        <a href="alyna-takahashi-resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+        <a href="https://www.linkedin.com/in/alyna-takahashi-0ab246269/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="mailto:at3730@barnard.edu">Email ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer"><span>© 2026 Alyna Takahashi</span></footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

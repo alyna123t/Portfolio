@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email automation · Alyna Takahashi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="case.css">
+</head>
+<body>
+<div class="wrap case">
+
+  <div class="case-top">
+    <a href="../index.html#work">← ALYNA TAKAHASHI</a>
+    <a href="../index.html#work">ALL WORK</a>
+  </div>
+
+  <section class="case-hero">
+    <span class="idx">07 · AUTOMATION</span>
+    <h1>Email automation</h1>
+    <p class="lede">Founder outreach that drafts itself in each sender's own voice, then waits in Gmail for a person to check it.</p>
+    <p class="org">OM VENTURE CAPITAL</p>
+  </section>
+
+  <dl class="case-meta">
+    <div><dt>ROLE</dt><dd>Solo builder</dd></div>
+    <div><dt>TIMELINE</dt><dd>Add dates</dd></div>
+    <div><dt>USERS</dt><dd>OM's deal team</dd></div>
+    <div><dt>TOOLS</dt><dd>Python, Google Sheets, Gmail, an LLM</dd></div>
+  </dl>
+
+  <div class="case-visual flow-visual">
+    <div class="flow">
+      <div class="flow-card">
+        <span class="flow-k">01 · SHEET ROW</span>
+        <div class="flow-sheet">
+          <div><b>Sender</b>Partner name</div>
+          <div><b>Startup</b>Acme Robotics</div>
+          <div><b>Founder</b>Jane Doe</div>
+          <div><b>Signal</b>Raised a seed round last week</div>
+        </div>
+      </div>
+      <span class="flow-arrow">→</span>
+      <div class="flow-card">
+        <span class="flow-k">02 · SENDER'S TEMPLATE</span>
+        <p>Picks the email format of whoever is sending, so it sounds like them.</p>
+      </div>
+      <span class="flow-arrow">→</span>
+      <div class="flow-card">
+        <span class="flow-k">03 · AI TAILORING</span>
+        <p>Writes the personal part from the signal and the company description.</p>
+      </div>
+      <span class="flow-arrow">→</span>
+      <div class="flow-card dark">
+        <span class="flow-k">04 · GMAIL DRAFT</span>
+        <p>Lands in the sender's drafts. They edit it and hit send themselves.</p>
+      </div>
+    </div>
+    <span class="flow-note">Illustrative example · not a real founder</span>
+  </div>
+
+  <section class="block">
+    <h2>OVERVIEW</h2>
+    <div class="body">
+      <p>At OM Venture Capital, I taught myself Python and built a tool that drafts personalized founder outreach. Someone adds a founder to a shared Google Sheet, and a tailored email shows up in their own Gmail drafts, written in their voice and ready to review.</p>
+      <p>Outreach went from about 40 drafts a day written by hand to about 81, and the team kept using the tool every day after I left.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>THE PROBLEM</h2>
+    <div class="body">
+      <p>Founder outreach and deal sourcing took up the biggest share of the team's week. Every email was researched and written by hand: find out why the company was interesting, work out how it fit what OM looks for, then write a note that didn't read like a template.</p>
+      <div class="insight">
+        <div class="label">INSIGHT</div>
+        <p>The research was already happening. The team noted why a founder caught their eye, like a funding announcement or an event where they met. What took the time was turning that note into a good email, over and over.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>WHAT I BUILT</h2>
+    <div class="body">
+      <ol class="steps">
+        <li><b>01</b><span><strong>Add a row.</strong> The team fills in five fields in a shared Google Sheet: the sender's name, the startup, the founder, the signal (a note like "Heard about it at a Yale event," or a link to a funding announcement, YC page or press release), and a company description from OM's internal database.</span></li>
+        <li><b>02</b><span><strong>It starts on its own.</strong> Filling in the row triggers the workflow. There's nothing extra to click.</span></li>
+        <li><b>03</b><span><strong>Match the sender's voice.</strong> The tool reads the sender's name and uses that person's own email format.</span></li>
+        <li><b>04</b><span><strong>Tailor the message.</strong> An AI model writes the personalized part from the signal and the description. It can mention a recent raise or the article where OM found them, and explain why the product fits what OM looks for.</span></li>
+        <li><b>05</b><span><strong>A person sends it.</strong> The draft goes to the sender's own Gmail drafts folder, where they read it, edit it and send it themselves.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>DESIGN DECISIONS</h2>
+    <div class="body">
+      <h3>Start in the tool they already used</h3>
+      <p>The team already tracked founders in a spreadsheet, so the input is just a row in that sheet. There was no new app to learn and no extra step in their day.</p>
+      <h3>Every email sounds like its sender</h3>
+      <p>Founders get a lot of cold email. A note that sounds like a specific partner, and not like a firm's template, is more likely to get a reply, so each sender's own format comes first and the AI only fills in the personal part.</p>
+      <h3>Drafts, never sends</h3>
+      <p>Nothing reaches a founder until a person has read it. Saving to the sender's own drafts folder means review happens where they already work, and the email still comes from them.</p>
+      <p class="todo">Add something you tried that didn't work, or feedback from the team that changed the tool.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>IMPACT</h2>
+    <div class="body">
+      <div class="metrics">
+        <div class="metric"><div class="n">40 → 81</div><div class="l">drafts per day, about double</div></div>
+        <div class="metric"><div class="n">5</div><div class="l">fields per founder, and that's the whole input</div></div>
+        <div class="metric"><div class="n">Daily</div><div class="l">still in use after I left</div></div>
+      </div>
+      <p class="todo">Add the quote from your recommendation saying the tool became a standard part of his workflow, with his name and title if he's happy to be named.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>LEARNINGS</h2>
+    <div class="body">
+      <p class="todo">What you learned teaching yourself Python for this, and what you'd add next (e.g. tracking reply rates, or pulling the signal in automatically).</p>
+    </div>
+  </section>
+
+  <div class="case-next">
+    <span class="lbl">NEXT PROJECT</span>
+    <a href="podcast-transcriber.html">Podcast transcriber <span class="go">→</span></a>
+  </div>
+
+  <footer class="site-footer"><span>© 2026 Alyna Takahashi</span><a href="../index.html#work">Back to all work</a></footer>
+</div>
+</body>
+</html>
